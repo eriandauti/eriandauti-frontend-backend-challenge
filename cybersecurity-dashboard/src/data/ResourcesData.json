@@ -1,0 +1,14 @@
+[
+    {
+      "title": "Web Security Basics",
+      "description": "Learn the fundamentals of web security.",
+      "category": "Web Security",
+      "link": "https://example.com/web-security"
+    },
+    {
+      "title": "Networking Fundamentals",
+      "description": "Learn about the basic concepts of networking.",
+      "category": "Networking",
+      "link": "https://example.com/networking"
+    }
+  ]

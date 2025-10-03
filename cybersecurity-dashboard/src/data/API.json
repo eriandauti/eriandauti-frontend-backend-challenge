@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Web Security From Zero To Hero",
+        "description": "Learn Web Security from Zero to Hero.",
+        "category": "Web Security",
+        "link": "https://udemy.com/training/web-security"
+    },
+    {
+        "title": "Networking Fundamentals",
+        "description": "Learn Networking fundamental concepts.",
+        "category": "Networking",
+        "link": "https://udemy.com/training/web-security"
+    },
+    {
+        "title": "CTF",
+        "description": "Learn CTF.",
+        "category": "CTF",
+        "link": "https://udemy.com/training/web-security"
+    }
+]
